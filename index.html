@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ececee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0a0e" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Nexora">
+  <title>Nexora</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside id="sidebar" class="sidebar"></aside>
+    <div class="content">
+      <header class="topbar">
+        <h1 id="title">Home</h1>
+        <span id="status" class="status">Checking...</span>
+        <button id="themeBtn" class="round" aria-label="Switch theme"></button>
+      </header>
+      <main id="view"></main>
+    </div>
+  </div>
+  <nav id="tabs" class="tabs" aria-label="Main"></nav>
+  <div id="sheet" class="sheet hidden"></div>
+  <div id="gate"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/sync.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/registry.js"></script>
+  <script src="js/backup.js"></script>
+  <script src="apps/dashboard/app.js"></script>
+  <script src="apps/focus-timer/app.js"></script>
+  <script src="apps/portfolio/app.js"></script>
+  <script src="apps/habit-tracker/app.js"></script>
+  <script src="apps/timetable/app.js"></script>
+  <script src="apps/maths-log/app.js"></script>
+  <script src="apps/sales-log/app.js"></script>
+  <script src="apps/idea-inbox/app.js"></script>
+  <script src="apps/lead-tracker/app.js"></script>
+  <script src="apps/money/app.js"></script>
+  <script src="apps/settings/app.js"></script>
+  <script src="js/gate.js"></script>
+  <script src="js/shell.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    }
+  </script>
+</body>
+</html>
