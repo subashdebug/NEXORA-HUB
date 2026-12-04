@@ -1,8 +1,0 @@
-CREATE TABLE IF NOT EXISTS kv (
-  key TEXT PRIMARY KEY,
-  value TEXT,
-  deleted INTEGER NOT NULL DEFAULT 0,
-  updated_at INTEGER NOT NULL,
-  synced_at INTEGER NOT NULL
-);
-CREATE INDEX IF NOT EXISTS kv_synced ON kv(synced_at);
